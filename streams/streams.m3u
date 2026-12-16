@@ -1,6 +1,13 @@
 #EXTM3U
-# Playlist generated 2026-12-15T13:23:15Z from https://xo.livexoapp1.workers.dev/sports
+# Playlist generated 2026-12-16T06:42:00Z from https://xo.livexoapp1.workers.dev/sports
 # DRM entries carry a ClearKey kid:key pair; players must support DASH + ClearKey.
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="SonyLiv Live Event",Bangladesh vs UAE - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797452030~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=d1766ad8901a938a8c9b259f14eb5a6018ead1ec9d5bd2531f3ae3fddc7eafb7
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="SonyLiv Event Backup",ENG | Bangladesh vs UAE - 16 Dec 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.sonyliv.com/
+#EXTVLCOPT:http-origin=https://www.sonyliv.com
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/603/logo/240x240/mobile_logo_237244001666780563.png" group-title="SONY SPORTS",SONY LIV 1
 http://live.balajibroadband.com:3500/live/162.m3u8
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/604/logo/240x240/mobile_logo_093449001666780976.png" group-title="SONY SPORTS",Sony Sports Ten 2
@@ -15,109 +22,251 @@ http://live.balajibroadband.com:3500/live/892.m3u8
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=105349
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/606/logo/240x240/mobile_logo_689539001672145843.png" group-title="SONY SPORTS",Sony Sports Ten 5
 https://alex4528.site/k7m2q9x4b8nc/stream.ts?id=105350
+#EXTINF:-1 tvg-logo="https://img.willow.tv/apps/wlw-nw-lgo.png" group-title="World Wide",IPL Auction 2027 - HOP S1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
 #EXTINF:-1 tvg-logo="https://img.willow.tv/apps/wlw-nw-lgo.png" group-title="World Wide",Women U19 Asia Cup - HOP S1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg" group-title="World Wide",Darts PDC World Championship - HOP S1
+#KODIPROP:inputstream.adaptive.license_key=00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/IMG_20260929_113300_445.PNG" group-title="World Wide",Portland Trail Blazers vs Denver Nuggets
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+#EXTVLCOPT:http-origin=https://gooz.aapmains.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://chatgpt.hereisman.net/playlist/62725/load-playlist?&extension=.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="World Wide",Portland Trail Blazers vs Denver Nuggets - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/ycccaaa.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="World Wide",Al Hazem vs Al Qadsiah - HOP S1
+http://193.47.62.55/hls/F666.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="World Wide",Portland Trail Blazers vs Denver Nuggets - HOP S2
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDAAAaA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg" group-title="World Wide",Netherlands W vs Poland W - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9dac047d-f920-41a3-8c05-00ac9f555560/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="World Wide",Cleveland Cavaliers vs San Antonio Spurs - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDAAAaAAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg" group-title="World Wide",Romania W vs Spain W - HOP S1
+http://193.47.62.55/hls/F666.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg" group-title="World Wide",Cleveland Cavaliers vs San Antonio Spurs - HOP S2
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDAAAaAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg" group-title="World Wide",Damac vs Al Raed - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/aee6ae17-5d90-4c12-9fa1-2f2f4a5516ce/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="World Wide",North Texas vs Buffalo - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDAAAa.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="World Wide",Prachuap vs Nakhon Phanom United - HOP S1
+http://193.47.62.41/hls/SSSS.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Dallas Stars vs Washington Capitals - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDAAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="World Wide",Chiangrai Utd vs Mahasarakham - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a5957a2-8443-4bf3-9477-cef9e041c9bf/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Utah Mammoth vs New York Islanders - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="World Wide",Ayutthaya Utd vs Bangkapi - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e9137e19-4ef6-44f5-b6f0-23533f0b3bb0/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",St Louis Blues vs Winnipeg Jets - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDDA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="World Wide",Sisaket United vs Samui United - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/03244776-c9f4-42e0-bb76-0bddd9ad0b2b/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Nashville Predators vs Seattle Kraken - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/NDDD.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1689831056286076928/-JjHD3yu_400x400.jpg" group-title="World Wide",Phetchaburi vs Khonkaen Utd - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90f97884-8667-44ef-93aa-5a53614f6a3a/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Minnesota Wild vs Toronto Maple Leafs - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/ccccaaa.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="World Wide",Snooker Scottish Open - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/11e12593-85f2-47f2-95fd-3ecc0bd54c28/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1741738883782500353/WefLAabU_400x400.jpg" group-title="World Wide",America De Cali vs Once Caldas - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/D333AAA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="World Wide",Snooker Scottish Open - HOP S2
+http://193.47.62.41/hls/SSSSA.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Detroit Red Wings vs Los Angeles Kings - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/D333AA.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="World Wide",Snooker Scottish Open - HOP S3
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/ca37b123-8af3-49b4-8812-c14ba692f515/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Pittsburgh Penguins vs Tampa Bay Lightning - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/D333A.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg" group-title="World Wide",Snooker Scottish Open - HOP S4
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f53467ef-5ff3-47c0-a2be-c855236e742a/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",New Jersey Devils vs New York Rangers - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/D333.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="World Wide",Horse Racing - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/936f58d5-aec9-4578-8668-2c4b1e201ed6/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Columbus Blue Jackets vs Carolina Hurricanes - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.55/hls/vavavava.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg" group-title="World Wide",Horse Racing - HOP S2
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e86be614-9c43-4b81-9e21-57b75cc166db/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Buffalo Sabres vs Calgary Flames - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.55/hls/vavavavaq.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg" group-title="World Wide",Adelaide United vs Brisbane Roar - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/25ef51f2-7be6-4c4b-b5eb-5dc217c29354/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg" group-title="World Wide",Boston Bruins vs Florida Panthers - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/cccc.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg" group-title="World Wide",Melbourne Renegades W vs Sydney Sixers W - HOP S1
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/fdcf9872-2885-455a-ada1-aeacbf189c3a/master.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg" group-title="World Wide",Tulsa vs Kennesaw State - HOP S1
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.59/hls/cccca.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode (INDIA ONLY)",ENG | Bihar Yoddhas Vs Mumbai Xtreme
+http://193.47.62.43/hls/SSSS.m3u8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="World Wide",Bangladesh vs UAE - 16 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797446228~acl=/*~id=09975308745198942519175785733655~hmac=8162e4979ff7f5bb808cf7c9488de307ef51e1b6123903b8a176f0b6ba84a699
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR HIN (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR ENG (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR TAM (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR TEL (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR KAN (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - STAR ENGLISH HD
+https://spchown.bondsplive.site/852142/logosp.webp
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - STAR HINDI HD
+https://spchown.bondsplive.site/852143/logosp.webp
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg" group-title="SP",IPL Auction 2027 vs IPL Auction 2027 - WILLOW2 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="SP",U19 Asia Cup vs U19 Asia Cup - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="SP",U19 Asia Cup vs U19 Asia Cup - STARZPLAY FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="SP",U19 Asia Cup vs U19 Asia Cup - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg" group-title="SP",U19 Asia Cup vs U19 Asia Cup - SonyLiv (Asia)
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="SP",GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="SP",GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="SP",GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
+http://193.47.62.59/hls/UUUU.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="SP",Trail Blazers vs Nugget - SKY MIX DE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="SP",Trail Blazers vs Nugget - SERVER 4
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9dac047d-f920-41a3-8c05-00ac9f555560/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="SP",Trail Blazers vs Nugget - NBA HD
+https://chatgpt.hereisman.net/playlist/62725/load-playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="SP",Trail Blazers vs Nugget - SD SERVER
+http://193.47.62.55/hls/F666.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Trail%20Blazers%20vs%20Nugget.jpg" group-title="SP",Trail Blazers vs Nugget - SKY MIX DE HD
+https://bl.rutube.ru/livestream/a8983f2de47db830f6a6977cb71a13df/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8818013edcd9c3fdd7897277ea50fce5:5fd5fb550ef5edf426c2d32f40b5d70c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kc5sbhumen/out/v1/f90907f7cd05488a8883c1c321604728/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - HOTSTAR HIN - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - HOTSTAR ENG - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - HOTSTAR TAM - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - HOTSTAR TEL - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg" group-title="SP",IPL Auction Vs IPL Auction - HOTSTAR KAN - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SP",Asia Cup Vs Asia Cup - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SP",Asia Cup Vs Asia Cup - STARZPLAY - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SP",Asia Cup Vs Asia Cup - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00ed0d32fe36606301740f5da31e07dd:7283785fe715bd6ac462141b70c669e4
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qfypov1owp/out/v1/c201ca01cdac4a26aee60dd698c604ac/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="SP",Asia Cup Vs Asia Cup - SonyLiv
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/criclive1612/ENG/master.m3u8
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d13c2eb-7092-4007-8e82-272f1f446886/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket",ACC Women's U19 Asia Cup 2026 - 11th Match - Bangladesh Women U19 vs United Arab Emirates Women U19
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8abd70d32b5b0f54b080b1afcea3922a:1f67523632c510e8f891c6c60cf242e2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/17n63jrqxo/out/v1/cef62c14669a4150b6af27236401029f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b37e3d9-4d8c-4ba5-a01e-171518907b8e/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow Cricket",IPL 2027 Player Auction - IPL 2027 Auction
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cd502992984f0196acf899b6979489c9:ea0e1fe8b328277c5db17d6008b697a7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1/199c1439e02245b8a27c80d8b94814a7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-app.png" group-title="Fancode (INDIA ONLY)",ENG | Bahrain Vs Maldives
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251581_english_hls_e9951feb6773871_1ta-di_h264/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-App.png" group-title="Fancode (INDIA ONLY)",ENG | Roorkee Striker Vs Ganga Warriors
+https://in-mc-vod.fancode.com/mumbai/4251667_english_hls_187470027c66900_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode (INDIA ONLY)",ENG | Up Challengers Vs Bengaluru Thunders
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251646_english_hls_fb4a24488d28330_1ta-di_h264/index.m3u8
+https://in-mc-vod.fancode.com/mumbai/4251583_english_hls_70cac7f71087013_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-App.jpg" group-title="Fancode (INDIA ONLY)",ENG | Yalla Shabab Giants Vs Royal Oman Stallions
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251103_english_hls_a333445f5e79069_1ta-di_h264/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="Fancode (INDIA ONLY)",ENG | Auction
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251316_english_hls_ee31f6403f53976_1ta-di_h264/index.m3u8
 #EXTINF:-1 tvg-logo="https://logowik.com/content/uploads/images/fox-sports3529.jpg" group-title="FOX",FS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
@@ -158,40 +307,20 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode Worldwide",[LIVE] Bihar Yoddhas Vs Mumbai Xtreme
-https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251581_english_hls_e9951feb6773871_1ta-di_h264%2Findex.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251646_53191_ROS_GAW_FC-App.png" group-title="Fancode Worldwide",[LIVE] Roorkee Striker Vs Ganga Warriors
-https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251646_english_hls_fb4a24488d28330_1ta-di_h264%2Findex.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/WI-vs-PAK_odi_fc-web.png" group-title="Fancode Worldwide",[UPCOMING] West Indies Women vs Pakistan Women - Pakistan Women tour of West Indies, 2026
-https://allinonereborn2.online/fctest/playlists/match_4251263_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] South Australian Scorpions vs Western Australia Women - Women's National Cricket League, 2026/27
-https://allinonereborn2.online/fctest/playlists/match_4249536_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-app.png" group-title="Fancode Worldwide",[LIVE] Bahrain Vs Maldives
+https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251667_english_hls_187470027c66900_1ta-di_h264%2Findex.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode Worldwide",[LIVE] Up Challengers Vs Bengaluru Thunders
+https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251583_english_hls_70cac7f71087013_1ta-di_h264%2Findex.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-App.jpg" group-title="Fancode Worldwide",[LIVE] Yalla Shabab Giants Vs Royal Oman Stallions
+https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251103_english_hls_a333445f5e79069_1ta-di_h264%2Findex.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="Fancode Worldwide",[LIVE] Auction
+https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251316_english_hls_ee31f6403f53976_1ta-di_h264%2Findex.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251269_53175_THU_STR_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Sydney Thunder vs Adelaide Strikers - Big Bash League, 2026/27
 https://allinonereborn2.online/fctest/playlists/match_4251269_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode Worldwide",[UPCOMING] Delhi Legends vs Chennai Kings - Super T10 League 2026
-https://allinonereborn2.online/fctest/playlists/match_4251582_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250993_53025_HAZ_ALQ_FC-Web_1795077036357.png" group-title="Fancode Worldwide",[UPCOMING] Al-Hazem FC vs Al-Qadsiah FC - Roshn Saudi League 2026-2027
-https://allinonereborn2.online/fctest/playlists/match_4250993_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250994_53025_AAS_ETT_FC-Web_1795077036222.png" group-title="Fancode Worldwide",[UPCOMING] Al-Ahli Saudi FC vs Al-Ettifaq - Roshn Saudi League 2026-2027
-https://allinonereborn2.online/fctest/playlists/match_4250994_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251493_53185_ZAM_RB_FC-Web.png" group-title="Fancode Worldwide",[UPCOMING] Zamora vs Real Betis - Copa del Rey 2026-27
-https://allinonereborn2.online/fctest/playlists/match_4251493_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251508_53185_CEE_MAG_FC-Web.png" group-title="Fancode Worldwide",[UPCOMING] CE Europa vs Malaga - Copa del Rey 2026-27
-https://allinonereborn2.online/fctest/playlists/match_4251508_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250737_53016_MCI_BC_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Manchester City vs Bradford City - Carabao Cup 2026-27
-https://allinonereborn2.online/fctest/playlists/match_4250737_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251494_53185_CAR_SEV_FC-Web.png" group-title="Fancode Worldwide",[UPCOMING] FC Cartagena vs Sevilla FC - Copa del Rey 2026-27
-https://allinonereborn2.online/fctest/playlists/match_4251494_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Antequera CF vs Villarreal CF - Copa del Rey 2026-27
-https://allinonereborn2.online/fctest/playlists/match_4251495_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251496_53185_RZ_BAR_FC-Web.png" group-title="Fancode Worldwide",[UPCOMING] Real Zaragoza vs FC Barcelona - Copa del Rey 2026-27
-https://allinonereborn2.online/fctest/playlists/match_4251496_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251667_53193_BRN_MDV_fc-web.png" group-title="Fancode Worldwide",[UPCOMING] Bahrain vs Maldives - Gelephu Men's T20I Tri-Series 2026
-https://allinonereborn2.online/fctest/playlists/match_4251667_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode Worldwide",[UPCOMING] UP Challengers vs Bengaluru Thunders - Super T10 League 2026
-https://allinonereborn2.online/fctest/playlists/match_4251583_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251103_53163_YSG_ROS_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Yalla Shabab Giants vs Royal Oman Stallions - Oman D20 2026
-https://allinonereborn2.online/fctest/playlists/match_4251103_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797332506046.png" group-title="Fancode Worldwide",[UPCOMING] Australia vs New Zealand - New Zealand tour of Australia, 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4250960_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249537_53075_AM-W_NSW-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] ACT Meteors vs New South Wales Breakers - Women's National Cricket League, 2026/27
+https://allinonereborn2.online/fctest/playlists/match_4249537_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251647_53191_JWK_ROS_FC-Web.png" group-title="Fancode Worldwide",[UPCOMING] Jwala Kings vs Roorkee Striker - Haridwar T20 League 2026
 https://allinonereborn2.online/fctest/playlists/match_4251647_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251668_53193_BRN_BHU_fc-web.png" group-title="Fancode Worldwide",[UPCOMING] Bahrain vs Bhutan - Gelephu Men's T20I Tri-Series 2026
@@ -208,33 +337,53 @@ https://allinonereborn2.online/fctest/playlists/match_4251648_ENG/english.m3u8
 https://allinonereborn2.online/fctest/playlists/match_4251079_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" group-title="Fancode Worldwide",[UPCOMING] Bengaluru Thunders vs Chennai Kings - Super T10 League 2026
 https://allinonereborn2.online/fctest/playlists/match_4251586_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="Fancode Worldwide",[UPCOMING] Belgium vs Germany - FIH Pro League Men's Season 8 2026
-https://allinonereborn2.online/fctest/playlists/match_4251358_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251105_53163_MUT_IAI_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Muscat Thunderers vs IAS Invincibles - Oman D20 2026
 https://allinonereborn2.online/fctest/playlists/match_4251105_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250997_53025_ALF_ANF_FC-Web_1795077036915.png" group-title="Fancode Worldwide",[UPCOMING] Al-Fayha FC vs Al-Nassr FC - Roshn Saudi League 2026-2027
 https://allinonereborn2.online/fctest/playlists/match_4250997_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/10_web.png" group-title="Fancode Worldwide",[UPCOMING] LA vs BOS - WTGL 2026
-https://allinonereborn2.online/fctest/playlists/match_4250621_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Kakinada-Premier-League-Auction-2026-Web.png" group-title="Fancode Worldwide",[UPCOMING] Auction - Kakinada Premier League Auction
-https://allinonereborn2.online/fctest/playlists/match_4251316_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Girona FC vs Deportivo Alaves - Copa del Rey 2026-27
 https://allinonereborn2.online/fctest/playlists/match_4251497_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Castellón vs Albacete - Copa del Rey 2026-27
 https://allinonereborn2.online/fctest/playlists/match_4251498_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Reus FC Reddis vs Real Sociedad - Copa del Rey 2026-27
 https://allinonereborn2.online/fctest/playlists/match_4251499_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251428_53183_BEL-W_GER-W_FC-WEB.jpg" group-title="Fancode Worldwide",[UPCOMING] Belgium Women vs Germany Women - FIH Pro League Women's Season 8 2026
-https://allinonereborn2.online/fctest/playlists/match_4251428_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="Fancode Worldwide",[UPCOMING] Spain vs Netherlands - FIH Pro League Men's Season 8 2026
-https://allinonereborn2.online/fctest/playlists/match_4251359_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250738_53016_CRY_SUN_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Crystal Palace vs Sunderland - Carabao Cup 2026-27
 https://allinonereborn2.online/fctest/playlists/match_4250738_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Roma Women vs Real Madrid Women - UEFA Women's Champions League 2026-27
 https://allinonereborn2.online/fctest/playlists/match_4249513_ENG/english.m3u8
 #EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249514_53078_BAY-W_BAR-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Bayern Munich Women vs Barcelona Women - UEFA Women's Champions League 2026-27
 https://allinonereborn2.online/fctest/playlists/match_4249514_ENG/english.m3u8
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724316462758_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_DDT_landscape_thumb.jpg" group-title="SonyLiv Event Worldwide",[UPCOMING] Upcoming - MG Indian Super League 2026-27 - Sony Sports Ten 2 [ENG]
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249515_53078_INT-W_ARS-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Inter Women vs Arsenal Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249515_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249516_53078_KOG-W_BEN-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] HB Køge Women vs Benfica Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249516_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249517_53078_MCI-W_AW-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Manchester City Women vs Austria Wien Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249517_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249518_53078_OHL-W_CHE-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Oud-Heverlee Leuven Women vs Chelsea F.C. Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249518_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249519_53078_OLY-W_BKH-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] OL Lyonnes vs BK Häcken Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249519_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249520_53078_PSG-W_JUV-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Paris Saint-Germain Women vs Juventus Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249520_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249521_53078_SVT-W_PFC-W_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Servette Women vs Paris FC Women - UEFA Women's Champions League 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4249521_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250739_53016_LIV_BOU_fc-web.jpg" group-title="Fancode Worldwide",[UPCOMING] Liverpool vs Bournemouth - Carabao Cup 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4250739_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Mirandés vs Deportivo de La Coruna - Copa del Rey 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4251500_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Arosa SC vs Atletico de Madrid - Copa del Rey 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4251501_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] Rayo Majadahonda vs CA Osasuna - Copa del Rey 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4251502_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Football_FC-Web_1796981019075.png" group-title="Fancode Worldwide",[UPCOMING] UE Sant Andreu vs Valencia CF - Copa del Rey 2026-27
+https://allinonereborn2.online/fctest/playlists/match_4251503_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="Fancode Worldwide",[UPCOMING] Belgium vs Germany - FIH Pro League Men's Season 8 2026
+https://allinonereborn2.online/fctest/playlists/match_4251358_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" group-title="Fancode Worldwide",[UPCOMING] Spain vs Netherlands - FIH Pro League Men's Season 8 2026
+https://allinonereborn2.online/fctest/playlists/match_4251359_ENG/english.m3u8
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="SonyLiv Event Worldwide",[LIVE] Bangladesh vs UAE - 16 Dec 2026 [ENG] - Sony Sports Ten 5 [ENG]
+https://events-1fe.pages.dev/player.html?url=https%3A%2F%2Fmini.allinonereborn.site%2Fevents%2Fstream_proxy.php%3Furl%3Dhttps%253A%252F%252Fsonyeventsglobal.akamaized.net%252Fhls%252Flive%252F2120299%252Fcriclive1612%252FENG%252Fstd_lrh-800300010.m3u8%253Fhdnea%253Dexp%253D1797446228~acl%253D%252F*~id%253D09975308745198942519175785733655~hmac%253D8162e4979ff7f5bb808cf7c9488de307ef51e1b6123903b8a176f0b6ba84a699
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724317972558_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_Tonight_landscape_thumb.jpg" group-title="SonyLiv Event Worldwide",[UPCOMING] Upcoming - MG Indian Super League 2026-27 - Sony Sports Ten 2 [ENG]
 https://sonyliv.com
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030975/1796985950718156_ACC_Womens_U19_Asia_Cup_2026_GOB_Landscape_Thumb.jpg" group-title="SonyLiv Event Worldwide",[UPCOMING] Upcoming - DP World Women's U19 Asia Cup 2026 - Sony Sports Ten 5 [HIN]
 https://sonyliv.com
