@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "https://xo.livexoapp1.workers.dev/sports",
-    "generated_at": "2026-12-18T04:17:33Z",
-    "count": 131,
+    "generated_at": "2026-12-18T10:41:09Z",
+    "count": 111,
     "categories": [
       "SonyLiv Live Event",
       "SonyLiv Event Backup",
@@ -21,34 +21,34 @@
   },
   "channels": [
     {
-      "name": "1st ODI - Bangladesh Women's Tour of New Zealand 2026",
+      "name": "India vs Bangladesh - Semi-Final - DP World Women's U19 Asia Cup 2026",
       "group": "SonyLiv Live Event",
-      "url": "https://sonydaimenew.akamaized.net/hls/live/2037143/Criclive1712/ENG/master.m3u8?hdnea=exp=1797615835~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=168b3f3284794a8e2cfe6e1917f125ef845a811614856ccdf921ec66918bf856",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797639233~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=538660c21acfc9fe82cf4ea3859f5ce72c754a01dd59243ba626baa3f46357eb",
       "headers": {},
       "key": null,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
       "tvg_id": null,
       "sid": "f5dc51ef-9558-4179-a145-5132d4969e45",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonydaimenew.akamaized.net%2Fhls%2Flive%2F2037143%2FCriclive1712%2FENG%2Fmaster.m3u8%3Fhdnea%3Dexp%3D1797615835~acl%3D%2A~id%3D15567844900197867dbaea76dba5fd9c95a32b2cae~hmac%3D168b3f3284794a8e2cfe6e1917f125ef845a811614856ccdf921ec66918bf856&name=1st%20ODI%20-%20Bangladesh%20Women%27s%20Tour%20of%20New%20Zealand%202026&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2022322%2FDAI18ME-ACC%2Fmaster.m3u8%3Fhdnea%3Dexp%3D1797639233~acl%3D%2A~id%3D15567844900197867dbaea76dba5fd9c95a32b2cae~hmac%3D538660c21acfc9fe82cf4ea3859f5ce72c754a01dd59243ba626baa3f46357eb&name=India%20vs%20Bangladesh%20-%20Semi-Final%20-%20DP%20World%20Women%27s%20U19%20Asia%20Cup%202026&from=sports&mode=web"
     },
     {
-      "name": "ENG | 1st ODI - 18 Dec 2026",
+      "name": "ENG | India vs Bangladesh - Semi-Final - 18 Dec 2026",
       "group": "SonyLiv Event Backup",
-      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
+      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
         "Referer": "https://www.sonyliv.com/",
         "Origin": "https://www.sonyliv.com"
       },
       "key": null,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",
-      "tvg_id": "1090559740",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
+      "tvg_id": "1090559743",
       "sid": "19e98c7e-0dc0-4514-b7c1-9082d4a062cf",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonymtmnew-akamaized.pages.dev%2Fhls%2Flive%2F2037143%2FCriclive1712%2FENG%2Fmaster.m3u8&name=ENG%20%7C%201st%20ODI%20-%2018%20Dec%202026&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonymtmnew-akamaized.pages.dev%2Fhls%2Flive%2F2094590%2Fcriclive1812%2FENG%2Fmaster.m3u8&name=ENG%20%7C%20India%20vs%20Bangladesh%20-%20Semi-Final%20-%2018%20Dec%202026&from=sports&mode=web"
     },
     {
       "name": "SONY LIV 1",
@@ -142,6 +142,51 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Falex4528.site%2Fk7m2q9x4b8nc%2Fstream.ts%3Fid%3D105350&name=Sony%20Sports%20Ten%205&from=sports&mode=web"
     },
     {
+      "name": "SA vs ENG - HOP S1",
+      "group": "World Wide",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "key": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702",
+      "logo": "https://img.willow.tv/apps/wlw-nw-lgo.png",
+      "tvg_id": null,
+      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "proxied",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F2chqropqfi%2Fout%2Fv1%2F729d26467399413eb025fa1a339c48bb%2Fcenc.mpd&name=SA%20vs%20ENG%20-%20HOP%20S1&from=sports&mode=web"
+    },
+    {
+      "name": "MEL vs ADE - HOP S1",
+      "group": "World Wide",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "key": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a",
+      "logo": "https://img.willow.tv/apps/wlw-nw-lgo.png",
+      "tvg_id": null,
+      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "proxied",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fm6uyekaqur%2Fout%2Fv1%2Feb82d460905e45bb928bd7da04509bad%2Fcenc.mpd&name=MEL%20vs%20ADE%20-%20HOP%20S1&from=sports&mode=web"
+    },
+    {
+      "name": "Women U19 Asia Cup - HOP S1",
+      "group": "World Wide",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+      "logo": "https://img.willow.tv/apps/wlw-nw-lgo.png",
+      "tvg_id": null,
+      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "proxied",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fsgealfuxqe%2Fout%2Fv1%2F07c8adab51364248b446e8724fdf1b52%2Fcenc.mpd&name=Women%20U19%20Asia%20Cup%20-%20HOP%20S1&from=sports&mode=web"
+    },
+    {
       "name": "AUS vs NZ - HOP S1",
       "group": "World Wide",
       "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
@@ -157,259 +202,89 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Ftdxnqyd9qm%2Fout%2Fv1%2F24eb094d980e47fd853172629fb0665a%2Fcenc.mpd&name=AUS%20vs%20NZ%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
-      "name": "Prime Vision with Next Gen Stats",
+      "name": "Alpine Skiing World Cup - HOP S1",
       "group": "World Wide",
-      "url": "https://chatgpt.hereisman.net/playlist/62821/load-playlist?&extension=.m3u8",
-      "headers": {
-        "Referer": "https://gooz.aapmains.net",
-        "Origin": "https://gooz.aapmains.net",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/IMG_20260929_113300_445.PNG",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62821%2Fload-playlist%3F%26extension%3D.m3u8&name=Prime%20Vision%20with%20Next%20Gen%20Stats&from=sports&mode=web"
-    },
-    {
-      "name": "Los Angeles Chargers vs San Francisco 49ers",
-      "group": "World Wide",
-      "url": "https://chatgpt.hereisman.net/playlist/62819/load-playlist?&extension=.m3u8",
-      "headers": {
-        "Referer": "https://gooz.aapmains.net",
-        "Origin": "https://gooz.aapmains.net",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/IMG_20260929_113300_445.PNG",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62819%2Fload-playlist%3F%26extension%3D.m3u8&name=Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers&from=sports&mode=web"
-    },
-    {
-      "name": "Denver Nuggets vs Atlanta Hawks",
-      "group": "World Wide",
-      "url": "https://chatgpt.hereisman.net/playlist/62849/load-playlist?&extension=.m3u8",
-      "headers": {
-        "Referer": "https://gooz.aapmains.net",
-        "Origin": "https://gooz.aapmains.net",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/IMG_20260929_113300_445.PNG",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62849%2Fload-playlist%3F%26extension%3D.m3u8&name=Denver%20Nuggets%20vs%20Atlanta%20Hawks&from=sports&mode=web"
-    },
-    {
-      "name": "Stanford Cardinal vs Arizona State Sun Devils",
-      "group": "World Wide",
-      "url": "https://chatgpt.hereisman.net/playlist/62851/load-playlist?&extension=.m3u8",
-      "headers": {
-        "Referer": "https://gooz.aapmains.net",
-        "Origin": "https://gooz.aapmains.net",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/IMG_20260929_113300_445.PNG",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62851%2Fload-playlist%3F%26extension%3D.m3u8&name=Stanford%20Cardinal%20vs%20Arizona%20State%20Sun%20Devils&from=sports&mode=web"
-    },
-    {
-      "name": "Utah Mammoth vs Carolina Hurricanes",
-      "group": "World Wide",
-      "url": "https://chatgpt.hereisman.net/playlist/62848/load-playlist?&extension=.m3u8",
-      "headers": {
-        "Referer": "https://gooz.aapmains.net",
-        "Origin": "https://gooz.aapmains.net",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/IMG_20260929_113300_445.PNG",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62848%2Fload-playlist%3F%26extension%3D.m3u8&name=Utah%20Mammoth%20vs%20Carolina%20Hurricanes&from=sports&mode=web"
-    },
-    {
-      "name": "Los Angeles Chargers vs San Francisco 49ers - HOP S1",
-      "group": "World Wide",
-      "url": "http://193.47.62.50/hls/RIII.m3u8",
+      "url": "http://193.47.62.55/hls/55GGG.m3u8",
       "headers": {
         "Referer": "http://www.fawanews.sc/",
         "Origin": "http://www.fawanews.sc",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
       },
       "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg",
       "tvg_id": null,
       "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.50%2Fhls%2FRIII.m3u8&name=Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers%20-%20HOP%20S1&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.55%2Fhls%2F55GGG.m3u8&name=Alpine%20Skiing%20World%20Cup%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
-      "name": "Los Angeles Chargers vs San Francisco 49ers - HOP S2",
+      "name": "Sydney FC vs Perth Glory - HOP S1",
       "group": "World Wide",
-      "url": "http://193.47.62.55/hls/RIII.m3u8",
+      "url": "http://193.47.62.44/hls/GCCCA.m3u8",
       "headers": {
         "Referer": "http://www.fawanews.sc/",
         "Origin": "http://www.fawanews.sc",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
       },
       "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/2085247700241633280/p6l1BFby_400x400.jpg",
       "tvg_id": null,
       "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.55%2Fhls%2FRIII.m3u8&name=Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers%20-%20HOP%20S2&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.44%2Fhls%2FGCCCA.m3u8&name=Sydney%20FC%20vs%20Perth%20Glory%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
-      "name": "Los Angeles Chargers vs San Francisco 49ers - HOP S3",
+      "name": "Persik Kediri vs Java United - HOP S1",
       "group": "World Wide",
-      "url": "http://193.47.62.55/hls/RIIIX.m3u8",
+      "url": "http://193.47.62.44/hls/GCCCAAA.m3u8",
       "headers": {
         "Referer": "http://www.fawanews.sc/",
         "Origin": "http://www.fawanews.sc",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
       },
       "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg",
       "tvg_id": null,
       "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.55%2Fhls%2FRIIIX.m3u8&name=Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers%20-%20HOP%20S3&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.44%2Fhls%2FGCCCAAA.m3u8&name=Persik%20Kediri%20vs%20Java%20United%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
-      "name": "Los Angeles Chargers vs San Francisco 49ers - HOP S4",
+      "name": "PSS Sleman vs Persijap Jepara - HOP S1",
       "group": "World Wide",
-      "url": "http://193.47.62.50/hls/RIIIX.m3u8",
+      "url": "http://193.47.62.44/hls/GCCCAA.m3u8",
       "headers": {
         "Referer": "http://www.fawanews.sc/",
         "Origin": "http://www.fawanews.sc",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
       },
       "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/1686592534162923520/tLjYTNbc_400x400.jpg",
       "tvg_id": null,
       "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.50%2Fhls%2FRIIIX.m3u8&name=Los%20Angeles%20Chargers%20vs%20San%20Francisco%2049ers%20-%20HOP%20S4&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.44%2Fhls%2FGCCCAA.m3u8&name=PSS%20Sleman%20vs%20Persijap%20Jepara%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
-      "name": "Denver Nuggets vs Atlanta Hawks - HOP S1",
+      "name": "Melbourne Stars vs Adelaide Strikers - HOP S1",
       "group": "World Wide",
-      "url": "http://193.47.62.59/hls/LFFFAA.m3u8",
+      "url": "http://193.47.62.44/hls/GCCC.m3u8",
       "headers": {
         "Referer": "http://www.fawanews.sc/",
         "Origin": "http://www.fawanews.sc",
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
       },
       "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/1714774345271435264/fFEmLYDW_400x400.jpg",
       "tvg_id": null,
       "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.59%2Fhls%2FLFFFAA.m3u8&name=Denver%20Nuggets%20vs%20Atlanta%20Hawks%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Denver Nuggets vs Atlanta Hawks - HOP S2",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F3eb39dc9-8369-46d7-b551-b67557024ea5%2Fmaster.m3u8&name=Denver%20Nuggets%20vs%20Atlanta%20Hawks%20-%20HOP%20S2&from=sports&mode=web"
-    },
-    {
-      "name": "Philadelphia 76ers vs Dallas Mavericks - HOP S1",
-      "group": "World Wide",
-      "url": "http://193.47.62.59/hls/LFFFA.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.59%2Fhls%2FLFFFA.m3u8&name=Philadelphia%2076ers%20vs%20Dallas%20Mavericks%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Philadelphia 76ers vs Dallas Mavericks - HOP S2",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24c383b6-ac85-4081-887f-7a4822c2d490/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F24c383b6-ac85-4081-887f-7a4822c2d490%2Fmaster.m3u8&name=Philadelphia%2076ers%20vs%20Dallas%20Mavericks%20-%20HOP%20S2&from=sports&mode=web"
-    },
-    {
-      "name": "Indiana Pacers vs Portland Trail Blazers - HOP S1",
-      "group": "World Wide",
-      "url": "http://193.47.62.44/hls/LFFF.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.44%2Fhls%2FLFFF.m3u8&name=Indiana%20Pacers%20vs%20Portland%20Trail%20Blazers%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Indiana Pacers vs Portland Trail Blazers - HOP S2",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/00924fd5-17f1-408d-a39a-823bb9c1b107/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116445297094324224/76uN7Y6d_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F00924fd5-17f1-408d-a39a-823bb9c1b107%2Fmaster.m3u8&name=Indiana%20Pacers%20vs%20Portland%20Trail%20Blazers%20-%20HOP%20S2&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.44%2Fhls%2FGCCC.m3u8&name=Melbourne%20Stars%20vs%20Adelaide%20Strikers%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
       "name": "South Africa vs England - HOP S1",
@@ -446,283 +321,160 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.55%2Fhls%2F55GGG.m3u8&name=Australia%20vs%20New%20Zealand%20-%20HOP%20S1&from=sports&mode=web"
     },
     {
-      "name": "Utah Mammoth vs Carolina Hurricanes - HOP S1",
+      "name": "India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026",
       "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca92314-44ea-4cc1-b827-0ebd7a93a7fc/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F3ca92314-44ea-4cc1-b827-0ebd7a93a7fc%2Fmaster.m3u8&name=Utah%20Mammoth%20vs%20Carolina%20Hurricanes%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Edmonton Oilers vs Dallas Stars - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b5dd66d5-187f-4540-8257-04d880785d80/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2Fb5dd66d5-187f-4540-8257-04d880785d80%2Fmaster.m3u8&name=Edmonton%20Oilers%20vs%20Dallas%20Stars%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "New Jersey Devils vs Toronto Maple Leafs - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b12b7b94-a4c2-4f02-8e25-b74814f52ab3/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2Fb12b7b94-a4c2-4f02-8e25-b74814f52ab3%2Fmaster.m3u8&name=New%20Jersey%20Devils%20vs%20Toronto%20Maple%20Leafs%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Washington Capitals vs Detroit Red Wings - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdff4-4671-47c4-9ffa-5de56501627f/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F680cdff4-4671-47c4-9ffa-5de56501627f%2Fmaster.m3u8&name=Washington%20Capitals%20vs%20Detroit%20Red%20Wings%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Tampa Bay Lightning vs Calgary Flames - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8353299f-ffa8-4ffe-804b-3ee5a2750cdb/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F8353299f-ffa8-4ffe-804b-3ee5a2750cdb%2Fmaster.m3u8&name=Tampa%20Bay%20Lightning%20vs%20Calgary%20Flames%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Pittsburgh Penguins vs Los Angeles Kings - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5030d067-8769-4d1d-97c6-df99cc7200a5/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F5030d067-8769-4d1d-97c6-df99cc7200a5%2Fmaster.m3u8&name=Pittsburgh%20Penguins%20vs%20Los%20Angeles%20Kings%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Columbus Blue Jackets vs Seattle Kraken - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/742ef223-03e5-4512-81ac-0980d5a75fe6/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F742ef223-03e5-4512-81ac-0980d5a75fe6%2Fmaster.m3u8&name=Columbus%20Blue%20Jackets%20vs%20Seattle%20Kraken%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "Boston Bruins vs St Louis Blues - HOP S1",
-      "group": "World Wide",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/31356017-9831-451a-b4b6-439f968011ca/master.m3u8",
-      "headers": {
-        "Referer": "http://www.fawanews.sc/",
-        "Origin": "http://www.fawanews.sc",
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
-      },
-      "key": null,
-      "logo": "https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F31356017-9831-451a-b4b6-439f968011ca%2Fmaster.m3u8&name=Boston%20Bruins%20vs%20St%20Louis%20Blues%20-%20HOP%20S1&from=sports&mode=web"
-    },
-    {
-      "name": "1st ODI - 18 Dec 2026 [ENG] - Bangladesh Women's Tour of New Zealand 2026",
-      "group": "World Wide",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797610507~acl=/*~id=02273185680685909322639258768551~hmac=9643e74ea0c30d516ee68144847617746370ee3d6fddf698add10c73f2c963aa",
+      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797632936~acl=/*~id=76048801829686227689333327181984~hmac=d7846a4f247e810c53ba2812dc6178c59be0d09ef1db9923c0e3768c557adf34",
       "headers": {},
       "key": null,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
       "tvg_id": null,
       "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2037143%2FCriclive1712%2FENG%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1797610507~acl%3D%2F%2A~id%3D02273185680685909322639258768551~hmac%3D9643e74ea0c30d516ee68144847617746370ee3d6fddf698add10c73f2c963aa&name=1st%20ODI%20-%2018%20Dec%202026%20%5BENG%5D%20-%20Bangladesh%20Women%27s%20Tour%20of%20New%20Zealand%202026&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2094590%2Fcriclive1812%2FENG%2Fstd_lrh-800300010.m3u8%3Fhdnea%3Dexp%3D1797632936~acl%3D%2F%2A~id%3D76048801829686227689333327181984~hmac%3Dd7846a4f247e810c53ba2812dc6178c59be0d09ef1db9923c0e3768c557adf34&name=India%20vs%20Bangladesh%20-%20Semi-Final%20-%2018%20Dec%202026%20%5BENG%5D%20-%20DP%20World%20Women%27s%20U19%20Asia%20Cup%202026&from=sports&mode=web"
     },
     {
-      "name": "1st ODI - Bangladesh Women's Tour of New Zealand 2026",
-      "group": "World Wide",
-      "url": "https://sonymtmnew.akamaized.net/hls/live/2037143/Criclive1712/ENG/master.m3u8?hdnea=exp=1797615835~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=168b3f3284794a8e2cfe6e1917f125ef845a811614856ccdf921ec66918bf856",
-      "headers": {},
-      "key": null,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",
-      "tvg_id": null,
-      "sid": "504fecd1-9719-4bf9-ba27-8afdd5f20694",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonymtmnew.akamaized.net%2Fhls%2Flive%2F2037143%2FCriclive1712%2FENG%2Fmaster.m3u8%3Fhdnea%3Dexp%3D1797615835~acl%3D%2A~id%3D15567844900197867dbaea76dba5fd9c95a32b2cae~hmac%3D168b3f3284794a8e2cfe6e1917f125ef845a811614856ccdf921ec66918bf856&name=1st%20ODI%20-%20Bangladesh%20Women%27s%20Tour%20of%20New%20Zealand%202026&from=sports&mode=web"
-    },
-    {
-      "name": "AUS vs NZ - WILLOW FHD",
+      "name": "SA vs ENG - WILLOW FHD",
       "group": "SP",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd",
       "headers": {},
-      "key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
+      "key": "395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Futgl3i8b7l%2Fout%2Fv1%2F439f00fe3af940a4963107b6bce2dd32%2Fcenc.mpd&name=AUS%20vs%20NZ%20-%20WILLOW%20FHD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fpdx-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fk0cafa7po6%2Fout%2Fv1%2F732fe86e60214e54b891ca5324456980%2Fcenc.mpd&name=SA%20vs%20ENG%20-%20WILLOW%20FHD&from=sports&mode=web"
     },
     {
-      "name": "AUS vs NZ - FANCODE FHD",
+      "name": "SA vs ENG - WILLOW ALT",
       "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd",
       "headers": {},
-      "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
+      "key": "395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fns4tpxmwt9%2Fout%2Fv1%2F1084d5c9a97a4c5b9f9554c88f486646%2Fcenc.mpd&name=AUS%20vs%20NZ%20-%20FANCODE%20FHD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fpdx-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fk0cafa7po6%2Fout%2Fv1%2F732fe86e60214e54b891ca5324456980%2Fcenc.mpd&name=SA%20vs%20ENG%20-%20WILLOW%20ALT&from=sports&mode=web"
     },
     {
-      "name": "AUS vs NZ - WILLOW ALT",
-      "group": "SP",
-      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
-      "headers": {},
-      "key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Futgl3i8b7l%2Fout%2Fv1%2F439f00fe3af940a4963107b6bce2dd32%2Fcenc.mpd&name=AUS%20vs%20NZ%20-%20WILLOW%20ALT&from=sports&mode=web"
-    },
-    {
-      "name": "AUS vs NZ - TAPMAD FHD",
-      "group": "SP",
-      "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Ftencent-cdn.tapmad.com%2Fv1%2F01a14a9fb90c15fc60e91e1786b061%2F01a14a9feb881ea540a81c2b41b75e%2Fmain.m3u8&name=AUS%20vs%20NZ%20-%20TAPMAD%20FHD&from=sports&mode=web"
-    },
-    {
-      "name": "AUS vs NZ - PTV SPORTS HD",
-      "group": "SP",
-      "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.msnetworks.net%2Fptv-sports%2Fmaster.m3u8&name=AUS%20vs%20NZ%20-%20PTV%20SPORTS%20HD&from=sports&mode=web"
-    },
-    {
-      "name": "AUS vs NZ - TEN SPORTS HD",
-      "group": "SP",
-      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.msnetworks.net%2Ften-sports%2Fmaster.m3u8&name=AUS%20vs%20NZ%20-%20TEN%20SPORTS%20HD&from=sports&mode=web"
-    },
-    {
-      "name": "AUS vs NZ - SD SERVER",
-      "group": "SP",
-      "url": "http://193.47.62.55/hls/55GGG.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.55%2Fhls%2F55GGG.m3u8&name=AUS%20vs%20NZ%20-%20SD%20SERVER&from=sports&mode=web"
-    },
-    {
-      "name": "SL-W vs AUS-W - FANCODE FHD",
+      "name": "SA vs ENG - FANCODE FHD",
       "group": "SP",
       "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
       "headers": {},
       "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fmkhyo2kxny%2Fout%2Fv1%2Faefca6420f944a9482e117f315de535f%2Fcenc.mpd&name=SA%20vs%20ENG%20-%20FANCODE%20FHD&from=sports&mode=web"
+    },
+    {
+      "name": "SA vs ENG - SKY CRICKET FHD",
+      "group": "SP",
+      "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8&name=SA%20vs%20ENG%20-%20SKY%20CRICKET%20FHD&from=sports&mode=web"
+    },
+    {
+      "name": "SA vs ENG - TAPMAD FHD",
+      "group": "SP",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Ftencent-cdn.tapmad.com%2Fv1%2F01a14ab8af8915fc600b1e3e9683f0%2F01a14ab953dd1ea540a81c2b41b75f%2Fmain.m3u8&name=SA%20vs%20ENG%20-%20TAPMAD%20FHD&from=sports&mode=web"
+    },
+    {
+      "name": "SA vs ENG - SD SERVER",
+      "group": "SP",
+      "url": "http://193.47.62.44/hls/KKKKA.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "proxied",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.44%2Fhls%2FKKKKA.m3u8&name=SA%20vs%20ENG%20-%20SD%20SERVER&from=sports&mode=web"
+    },
+    {
+      "name": "SL-W vs AUS-W - FANCODE FHD",
+      "group": "SP",
+      "url": "https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8",
+      "headers": {},
+      "key": null,
       "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SL-W%20vs%20AUS-W.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fmkhyo2kxny%2Fout%2Fv1%2Faefca6420f944a9482e117f315de535f%2Fcenc.mpd&name=SL-W%20vs%20AUS-W%20-%20FANCODE%20FHD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-plive.fancode.com%2Fmumbai%2F4250960_english_hls_f92c6d849d12608_2ta-di_h264%2F1080p.m3u8&name=SL-W%20vs%20AUS-W%20-%20FANCODE%20FHD&from=sports&mode=web"
+    },
+    {
+      "name": "STA vs STR - WILLOW FHD",
+      "group": "SP",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+      "headers": {},
+      "key": "c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20STR.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F0zhunlyffm%2Fout%2Fv1%2F39f3dcf3783f482cbcc95a2d395915a1%2Fcenc.mpd&name=STA%20vs%20STR%20-%20WILLOW%20FHD&from=sports&mode=web"
+    },
+    {
+      "name": "STA vs STR - WILLOW ALT",
+      "group": "SP",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+      "headers": {},
+      "key": "c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20STR.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F0zhunlyffm%2Fout%2Fv1%2F39f3dcf3783f482cbcc95a2d395915a1%2Fcenc.mpd&name=STA%20vs%20STR%20-%20WILLOW%20ALT&from=sports&mode=web"
+    },
+    {
+      "name": "STA vs STR - TAPMAD FHD",
+      "group": "SP",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STA%20vs%20STR.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Ftencent-cdn.tapmad.com%2Fv1%2F01a14abbcff31ea540a81c2b41b760%2F01a14abc06421567ee931e109fa577%2Fmain.m3u8&name=STA%20vs%20STR%20-%20TAPMAD%20FHD&from=sports&mode=web"
     },
     {
       "name": "U19 Asia Cup vs U19 Asia Cup - WILLOW FHD",
       "group": "SP",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
       "headers": {},
-      "key": "f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996",
+      "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
       "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fxftqp6egu8%2Fout%2Fv1%2F23c28c6648224c5e9eb752642d749532%2Fcenc.mpd&name=U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup%20-%20WILLOW%20FHD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fsgealfuxqe%2Fout%2Fv1%2F07c8adab51364248b446e8724fdf1b52%2Fcenc.mpd&name=U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup%20-%20WILLOW%20FHD&from=sports&mode=web"
     },
     {
       "name": "U19 Asia Cup vs U19 Asia Cup - STARZPLAY FHD",
@@ -740,80 +492,41 @@
     {
       "name": "U19 Asia Cup vs U19 Asia Cup - WILLOW ALT",
       "group": "SP",
-      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xftqp6egu8/out/v1/23c28c6648224c5e9eb752642d749532/cenc.mpd",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
       "headers": {},
-      "key": "f884ee8819dfda246b09f1b751ff1797:4f25a404d1dc78e8fd1d7c8ffe685996",
+      "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
       "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fxftqp6egu8%2Fout%2Fv1%2F23c28c6648224c5e9eb752642d749532%2Fcenc.mpd&name=U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup%20-%20WILLOW%20ALT&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fsgealfuxqe%2Fout%2Fv1%2F07c8adab51364248b446e8724fdf1b52%2Fcenc.mpd&name=U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup%20-%20WILLOW%20ALT&from=sports&mode=web"
     },
     {
       "name": "U19 Asia Cup vs U19 Asia Cup - SonyLiv (Asia)",
       "group": "SP",
-      "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8",
+      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
       "headers": {},
       "key": null,
       "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonyeventsglobal.akamaized.net%2Fhls%2Flive%2F2120300%2Fcriclive1612%2FENG%2Fstd_lrh-800300010.m3u8&name=U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup%20-%20SonyLiv%20%28Asia%29&from=sports&mode=web"
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonymtmnew-akamaized.pages.dev%2Fhls%2Flive%2F2094590%2Fcriclive1812%2FENG%2Fmaster.m3u8&name=U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup%20-%20SonyLiv%20%28Asia%29&from=sports&mode=web"
     },
     {
-      "name": "Chargers vs 49er - TSN SPORTS FHD",
+      "name": "Sydney FC vs Perth Glory - SportDigital Fussball",
       "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
       "headers": {},
-      "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg",
+      "key": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20FC%20vs%20Perth%20Glory.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fw0rehjjrwe%2Fout%2Fv1%2F69a2a7041395406b970598f61680e7cf%2Fcenc.mpd&name=Chargers%20vs%2049er%20-%20TSN%20SPORTS%20FHD&from=sports&mode=web"
-    },
-    {
-      "name": "Chargers vs 49er - TSN SPORTS 3 FHD",
-      "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-      "headers": {},
-      "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Flsibpqruq1%2Fout%2Fv1%2F748887d614a84913ba8bcdf3c82823e6%2Fcenc.mpd&name=Chargers%20vs%2049er%20-%20TSN%20SPORTS%203%20FHD&from=sports&mode=web"
-    },
-    {
-      "name": "Chargers vs 49er - SKY TOP EVENT FHD",
-      "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
-      "headers": {},
-      "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fgjsukewpxp%2Fout%2Fv1%2Fef14aacf858248839b9867eec5caf563%2Fcenc.mpd&name=Chargers%20vs%2049er%20-%20SKY%20TOP%20EVENT%20FHD&from=sports&mode=web"
-    },
-    {
-      "name": "Chargers vs 49er - SporTV BR FHD",
-      "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd",
-      "headers": {},
-      "key": "51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fw8kwdfmlgs%2Fout%2Fv1%2F3aa321e477504937a439b602e078eb18%2Fcenc.mpd&name=Chargers%20vs%2049er%20-%20SporTV%20BR%20FHD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fssdefyhkkr%2Fout%2Fv1%2Fcf01290cb7f64525bdf861580a016ca8%2Fcenc.mpd&name=Sydney%20FC%20vs%20Perth%20Glory%20-%20SportDigital%20Fussball&from=sports&mode=web"
     },
     {
       "name": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
@@ -855,308 +568,305 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=http%3A%2F%2F193.47.62.59%2Fhls%2FUUUU.m3u8&name=GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS%20-%20SD%20SERVER&from=sports&mode=web"
     },
     {
-      "name": "Nuggets vs Hawk - NBA HD",
+      "name": "South Africa Vs England - WILLOW - AQ",
       "group": "SP",
-      "url": "https://chatgpt.hereisman.net/playlist/62849/load-playlist",
+      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+      "headers": {},
+      "key": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F2chqropqfi%2Fout%2Fv1%2F729d26467399413eb025fa1a339c48bb%2Fcenc.mpd&name=South%20Africa%20Vs%20England%20-%20WILLOW%20-%20AQ&from=sports&mode=web"
+    },
+    {
+      "name": "South Africa Vs England - WILLOW - ALT",
+      "group": "SP",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/2chqropqfi/out/v1/729d26467399413eb025fa1a339c48bb/cenc.mpd",
+      "headers": {},
+      "key": "f125f6171dec544a156978a1a5253443:ac1368074676f47eb1fab240a510a702",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F2chqropqfi%2Fout%2Fv1%2F729d26467399413eb025fa1a339c48bb%2Fcenc.mpd&name=South%20Africa%20Vs%20England%20-%20WILLOW%20-%20ALT&from=sports&mode=web"
+    },
+    {
+      "name": "South Africa Vs England - FANCODE - AQ",
+      "group": "SP",
+      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+      "headers": {},
+      "key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fmkhyo2kxny%2Fout%2Fv1%2Faefca6420f944a9482e117f315de535f%2Fcenc.mpd&name=South%20Africa%20Vs%20England%20-%20FANCODE%20-%20AQ&from=sports&mode=web"
+    },
+    {
+      "name": "South Africa Vs England - SKY CRICKET - AQ",
+      "group": "SP",
+      "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
       "headers": {},
       "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Hawk.jpg",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62849%2Fload-playlist&name=Nuggets%20vs%20Hawk%20-%20NBA%20HD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fbl.rutube.ru%2Flivestream%2F7c13a51576b9ff2601f08f5d57dd5169%2Findex.m3u8%3Fs%3DuiXES2ePt7xTpQnbJxn7Dg%26e%3D2074684474%26scheme%3Dhttps&name=South%20Africa%20Vs%20England%20-%20SKY%20CRICKET%20-%20AQ&from=sports&mode=web"
     },
     {
-      "name": "Nuggets vs Hawk - FHD SERVER",
+      "name": "South Africa Vs England - TAPMAD - AQ",
       "group": "SP",
-      "url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Hawk.jpg",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.kinescopecdn.net%2Fon-air%2F5bf2c07e-3604-42cf-959a-67ed8914ffd5%2F3eb39dc9-8369-46d7-b551-b67557024ea5%2Fmaster.m3u8&name=Nuggets%20vs%20Hawk%20-%20FHD%20SERVER&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Ftencent-cdn.tapmad.com%2Fv1%2F01a14ab8af8915fc600b1e3e9683f0%2F01a14ab953dd1ea540a81c2b41b75f%2Fmain.m3u8&name=South%20Africa%20Vs%20England%20-%20TAPMAD%20-%20AQ&from=sports&mode=web"
     },
     {
-      "name": "Nuggets vs Hawk - TSN SPORTS FHD",
+      "name": "Melbourne Stars Vs Adelaide Strikers - WILLOW - AQ",
       "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
       "headers": {},
-      "key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Hawk.jpg",
+      "key": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Stars%20Vs%20Adelaide%20Strikers.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fcjglydxghe%2Fout%2Fv1%2F8977baf175da4b94873194613dd3fe55%2Fcenc.mpd&name=Nuggets%20vs%20Hawk%20-%20TSN%20SPORTS%20FHD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fm6uyekaqur%2Fout%2Fv1%2Feb82d460905e45bb928bd7da04509bad%2Fcenc.mpd&name=Melbourne%20Stars%20Vs%20Adelaide%20Strikers%20-%20WILLOW%20-%20AQ&from=sports&mode=web"
     },
     {
-      "name": "New Zealand Women Vs Bangladesh Women - PRIME VIDEO - AQ",
+      "name": "Melbourne Stars Vs Adelaide Strikers - WILLOW - ALT",
       "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/m6uyekaqur/out/v1/eb82d460905e45bb928bd7da04509bad/cenc.mpd",
       "headers": {},
-      "key": "777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg",
+      "key": "9b663a06b65f5cf8700d07ae83f232ba:f477d836e95cf9c8ae93eaf778350b1a",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Stars%20Vs%20Adelaide%20Strikers.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fdlacdoyvs3%2Fout%2Fv1%2F620bd7b7c08f48d3a257c23b46572d8c%2Fcenc.mpd&name=New%20Zealand%20Women%20Vs%20Bangladesh%20Women%20-%20PRIME%20VIDEO%20-%20AQ&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fm6uyekaqur%2Fout%2Fv1%2Feb82d460905e45bb928bd7da04509bad%2Fcenc.mpd&name=Melbourne%20Stars%20Vs%20Adelaide%20Strikers%20-%20WILLOW%20-%20ALT&from=sports&mode=web"
     },
     {
-      "name": "New Zealand Women Vs Bangladesh Women - SonyLiv",
-      "group": "SP",
-      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonymtmnew-akamaized.pages.dev%2Fhls%2Flive%2F2037143%2FCriclive1712%2FENG%2Fmaster.m3u8&name=New%20Zealand%20Women%20Vs%20Bangladesh%20Women%20-%20SonyLiv&from=sports&mode=web"
-    },
-    {
-      "name": "Australia Vs New Zealand - WILLOW - AQ",
-      "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-      "headers": {},
-      "key": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Ftdxnqyd9qm%2Fout%2Fv1%2F24eb094d980e47fd853172629fb0665a%2Fcenc.mpd&name=Australia%20Vs%20New%20Zealand%20-%20WILLOW%20-%20AQ&from=sports&mode=web"
-    },
-    {
-      "name": "Australia Vs New Zealand - FANCODE - AQ",
-      "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-      "headers": {},
-      "key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fns4tpxmwt9%2Fout%2Fv1%2F1084d5c9a97a4c5b9f9554c88f486646%2Fcenc.mpd&name=Australia%20Vs%20New%20Zealand%20-%20FANCODE%20-%20AQ&from=sports&mode=web"
-    },
-    {
-      "name": "Australia Vs New Zealand - WILLOW - ALT",
-      "group": "SP",
-      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tdxnqyd9qm/out/v1/24eb094d980e47fd853172629fb0665a/cenc.mpd",
-      "headers": {},
-      "key": "3d07e735c2ea970845ce5b2744101f7e:a6f7732c2dc46b828f137621c72b0158",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Ftdxnqyd9qm%2Fout%2Fv1%2F24eb094d980e47fd853172629fb0665a%2Fcenc.mpd&name=Australia%20Vs%20New%20Zealand%20-%20WILLOW%20-%20ALT&from=sports&mode=web"
-    },
-    {
-      "name": "Australia Vs New Zealand - TAPMAD - AQ",
-      "group": "SP",
-      "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Ftencent-cdn.tapmad.com%2Fv1%2F01a14a9fb90c15fc60e91e1786b061%2F01a14a9feb881ea540a81c2b41b75e%2Fmain.m3u8&name=Australia%20Vs%20New%20Zealand%20-%20TAPMAD%20-%20AQ&from=sports&mode=web"
-    },
-    {
-      "name": "Australia Vs New Zealand - TEN SPORTS HD",
+      "name": "Melbourne Stars Vs Adelaide Strikers - TEN SPORTS HD",
       "group": "SP",
       "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Stars%20Vs%20Adelaide%20Strikers.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.msnetworks.net%2Ften-sports%2Fmaster.m3u8&name=Australia%20Vs%20New%20Zealand%20-%20TEN%20SPORTS%20HD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.msnetworks.net%2Ften-sports%2Fmaster.m3u8&name=Melbourne%20Stars%20Vs%20Adelaide%20Strikers%20-%20TEN%20SPORTS%20HD&from=sports&mode=web"
     },
     {
-      "name": "Australia Vs New Zealand - PTV SPORTS HD",
+      "name": "Melbourne Stars Vs Adelaide Strikers - PTV SPORTS HD",
       "group": "SP",
       "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Stars%20Vs%20Adelaide%20Strikers.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.msnetworks.net%2Fptv-sports%2Fmaster.m3u8&name=Australia%20Vs%20New%20Zealand%20-%20PTV%20SPORTS%20HD&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Flive.msnetworks.net%2Fptv-sports%2Fmaster.m3u8&name=Melbourne%20Stars%20Vs%20Adelaide%20Strikers%20-%20PTV%20SPORTS%20HD&from=sports&mode=web"
     },
     {
-      "name": "Los Angeles Chargers Vs San Francisco 49ers - TSN SPORTS 1 - AQ",
+      "name": "Melbourne Stars Vs Adelaide Strikers - TAPMAD - AQ",
       "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
-      "headers": {},
-      "key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fw0rehjjrwe%2Fout%2Fv1%2F69a2a7041395406b970598f61680e7cf%2Fcenc.mpd&name=Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers%20-%20TSN%20SPORTS%201%20-%20AQ&from=sports&mode=web"
-    },
-    {
-      "name": "Los Angeles Chargers Vs San Francisco 49ers - TSN SPORTS 3 - AQ",
-      "group": "SP",
-      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-      "headers": {},
-      "key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Flsibpqruq1%2Fout%2Fv1%2F748887d614a84913ba8bcdf3c82823e6%2Fcenc.mpd&name=Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers%20-%20TSN%20SPORTS%203%20-%20AQ&from=sports&mode=web"
-    },
-    {
-      "name": "Los Angeles Chargers Vs San Francisco 49ers - SKY TOP EVENT - AQ",
-      "group": "SP",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dg9oi3org7/out/v1/e75b690762ba4c4ca72bf30703a4473e/cenc.mpd?",
-      "headers": {},
-      "key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg",
-      "tvg_id": null,
-      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.live.fly.ww.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fdg9oi3org7%2Fout%2Fv1%2Fe75b690762ba4c4ca72bf30703a4473e%2Fcenc.mpd%3F&name=Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers%20-%20SKY%20TOP%20EVENT%20-%20AQ&from=sports&mode=web"
-    },
-    {
-      "name": "Los Angeles Chargers Vs San Francisco 49ers - CRICFy LIVE",
-      "group": "SP",
-      "url": "https://chatgpt.hereisman.net/playlist/62818/load-playlist?&.m3u8",
+      "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Stars%20Vs%20Adelaide%20Strikers.jpg",
       "tvg_id": null,
       "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fchatgpt.hereisman.net%2Fplaylist%2F62818%2Fload-playlist%3F%26.m3u8&name=Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers%20-%20CRICFy%20LIVE&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Ftencent-cdn.tapmad.com%2Fv1%2F01a14abbcff31ea540a81c2b41b760%2F01a14abc06421567ee931e109fa577%2Fmain.m3u8&name=Melbourne%20Stars%20Vs%20Adelaide%20Strikers%20-%20TAPMAD%20-%20AQ&from=sports&mode=web"
     },
     {
-      "name": "New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand",
-      "group": "Willow Cricket",
-      "url": "https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/utgl3i8b7l/out/v1/439f00fe3af940a4963107b6bce2dd32/cenc.mpd",
+      "name": "Asia Cup Vs Asia Cup - WILLOW - AQ",
+      "group": "SP",
+      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
       "headers": {},
-      "key": "8bb96423f859ec58a97490c7ce1c07fb:f8739c4c4f285662a89e54a39d806a94",
-      "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/6/BOXART-16X9/en-US._UR1920,1080_.jpeg",
-      "tvg_id": "B0HPMK3QCS",
+      "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fsgealfuxqe%2Fout%2Fv1%2F07c8adab51364248b446e8724fdf1b52%2Fcenc.mpd&name=Asia%20Cup%20Vs%20Asia%20Cup%20-%20WILLOW%20-%20AQ&from=sports&mode=web"
+    },
+    {
+      "name": "Asia Cup Vs Asia Cup - STARZPLAY - AQ",
+      "group": "SP",
+      "url": "https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd",
+      "headers": {},
+      "key": "0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fd1ifzl5cnhi7bu.cloudfront.net%2Fout%2Fv1%2F45ba30e075ad455a8767d3f33e67ea3d%2Findex.mpd&name=Asia%20Cup%20Vs%20Asia%20Cup%20-%20STARZPLAY%20-%20AQ&from=sports&mode=web"
+    },
+    {
+      "name": "Asia Cup Vs Asia Cup - WILLOW - ALT",
+      "group": "SP",
+      "url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd",
+      "headers": {},
+      "key": "9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fabfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fsgealfuxqe%2Fout%2Fv1%2F07c8adab51364248b446e8724fdf1b52%2Fcenc.mpd&name=Asia%20Cup%20Vs%20Asia%20Cup%20-%20WILLOW%20-%20ALT&from=sports&mode=web"
+    },
+    {
+      "name": "Asia Cup Vs Asia Cup - SonyLiv",
+      "group": "SP",
+      "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg",
+      "tvg_id": null,
+      "sid": "5b6a975d-2be2-4445-8bad-df6c4c11ffac",
+      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream.",
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonymtmnew-akamaized.pages.dev%2Fhls%2Flive%2F2094590%2Fcriclive1812%2FENG%2Fmaster.m3u8&name=Asia%20Cup%20Vs%20Asia%20Cup%20-%20SonyLiv&from=sports&mode=web"
+    },
+    {
+      "name": "England tour of South Africa 2026-27 - 1st Test - South Africa vs England",
+      "group": "Willow Cricket",
+      "url": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd",
+      "headers": {},
+      "key": "395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966",
+      "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/5/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "tvg_id": "B0HS5K661R",
       "sid": "b2794244-8a1e-42e4-a20c-5067ccd192e9",
       "reminder": null,
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fdash-ott.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Futgl3i8b7l%2Fout%2Fv1%2F439f00fe3af940a4963107b6bce2dd32%2Fcenc.mpd&name=New%20Zealand%20tour%20of%20Australia%202026-27%20-%202nd%20Test%20-%20Australia%20vs%20New%20Zealand&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fpdx-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fk0cafa7po6%2Fout%2Fv1%2F732fe86e60214e54b891ca5324456980%2Fcenc.mpd&name=England%20tour%20of%20South%20Africa%202026-27%20-%201st%20Test%20-%20South%20Africa%20vs%20England&from=sports&mode=web"
     },
     {
-      "name": "ENG | New Zealand Vs Australia",
+      "name": "Big Bash League 2026-27 - 5th Match - Melbourne Stars vs Adelaide Strikers",
+      "group": "Willow Cricket",
+      "url": "https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd",
+      "headers": {},
+      "key": "c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
+      "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.220cb998-b3ed-4281-b99f-ea6bb5d897cb/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "tvg_id": "B0HS7DZW7L",
+      "sid": "b2794244-8a1e-42e4-a20c-5067ccd192e9",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fss-ott.bia-cf.live.pv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F0zhunlyffm%2Fout%2Fv1%2F39f3dcf3783f482cbcc95a2d395915a1%2Fcenc.mpd&name=Big%20Bash%20League%202026-27%20-%205th%20Match%20-%20Melbourne%20Stars%20vs%20Adelaide%20Strikers&from=sports&mode=web"
+    },
+    {
+      "name": "ACC Women's U19 Asia Cup 2026 - Semi Final 2 - India Women U19 vs Bangladesh Women U19",
+      "group": "Willow Cricket",
+      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1se7tjrcbw/out/v1/ac87fc6bcbd64720ab1284d16a91f3f2/cenc.mpd",
+      "headers": {},
+      "key": "f45f480f51fe6d86177937aca6e2ee04:492b69ffaa467caeda4a52a8f72a32e9",
+      "logo": "https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.62faea7b-6577-4b3b-9bc1-d1b61f733789/2/BOXART-16X9/en-US._UR1920,1080_.jpeg",
+      "tvg_id": "B0HWGR1PDT",
+      "sid": "b2794244-8a1e-42e4-a20c-5067ccd192e9",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fiad-nitro%2Flive%2Fclients%2Fdash%2Fenc%2F1se7tjrcbw%2Fout%2Fv1%2Fac87fc6bcbd64720ab1284d16a91f3f2%2Fcenc.mpd&name=ACC%20Women%27s%20U19%20Asia%20Cup%202026%20-%20Semi%20Final%202%20-%20India%20Women%20U19%20vs%20Bangladesh%20Women%20U19&from=sports&mode=web"
+    },
+    {
+      "name": "ENG | England Vs South Africa",
       "group": "Fancode (INDIA ONLY)",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/index.m3u8",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8",
       "headers": {
         "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
         "Referer": "https://fancode.com/"
       },
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "tvg_id": "4250960",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
+      "tvg_id": "4251128",
       "sid": "5a1992ef-172b-4d9b-a61f-5de9231e108d",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream in an external player (VLC/MPV).",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4250960_english_hls_f92c6d849d12608_2ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20New%20Zealand%20Vs%20Australia&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251128_english_hls_8c2b8e42e692856_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20England%20Vs%20South%20Africa&from=sports&mode=web"
     },
     {
-      "name": "ENG | Sri Lanka Women Vs Australia Women",
+      "name": "ENG | Adelaide Strikers Vs Melbourne Stars",
       "group": "Fancode (INDIA ONLY)",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251663_english_hls_07d9a9cc5173554_1ta-di_h264/index.m3u8",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251271_english_hls_f95015ac6d77358_7ta-di_h264/index.m3u8",
       "headers": {
         "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
         "Referer": "https://fancode.com/"
       },
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png",
-      "tvg_id": "4251663",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-app_1797403063156.jpg",
+      "tvg_id": "4251271",
       "sid": "5a1992ef-172b-4d9b-a61f-5de9231e108d",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream in an external player (VLC/MPV).",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251663_english_hls_07d9a9cc5173554_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Sri%20Lanka%20Women%20Vs%20Australia%20Women&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251271_english_hls_f95015ac6d77358_7ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Adelaide%20Strikers%20Vs%20Melbourne%20Stars&from=sports&mode=web"
     },
     {
-      "name": "ENG | Thailand Vs Singapore",
+      "name": "ENG | Roorkee Striker Vs Bhagwanpur Heroes",
       "group": "Fancode (INDIA ONLY)",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251677_english_hls_ecad4743fe23096_1ta-di_h264/index.m3u8",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251651_english_hls_60a11e7e9866923_1ta-di_h264/index.m3u8",
       "headers": {
         "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
         "Referer": "https://fancode.com/"
       },
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-      "tvg_id": "4251677",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-App.png",
+      "tvg_id": "4251651",
       "sid": "5a1992ef-172b-4d9b-a61f-5de9231e108d",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream in an external player (VLC/MPV).",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251677_english_hls_ecad4743fe23096_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Thailand%20Vs%20Singapore&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251651_english_hls_60a11e7e9866923_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Roorkee%20Striker%20Vs%20Bhagwanpur%20Heroes&from=sports&mode=web"
     },
     {
-      "name": "ENG | Nepal Vs Namibia",
+      "name": "ENG | Maldives Vs Bahrain",
       "group": "Fancode (INDIA ONLY)",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/index.m3u8",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4251670_english_hls_53a9a0e04f59795_1ta-di_h264/index.m3u8",
       "headers": {
         "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
         "Referer": "https://fancode.com/"
       },
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251196_53172_NEP_NAM_FC-App.png",
-      "tvg_id": "4251196",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251670_53193_MDV_BRN_fc-app.png",
+      "tvg_id": "4251670",
       "sid": "5a1992ef-172b-4d9b-a61f-5de9231e108d",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream in an external player (VLC/MPV).",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251196_english_hls_1802b67a2f67910_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Nepal%20Vs%20Namibia&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251670_english_hls_53a9a0e04f59795_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Maldives%20Vs%20Bahrain&from=sports&mode=web"
     },
     {
-      "name": "ENG | Uganda Vs United Arab Emirates",
+      "name": "ENG | Sydney Fc Vs Perth Glory",
       "group": "Fancode (INDIA ONLY)",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251197_english_hls_fc408818a845847_1ta-di_h264/index.m3u8",
+      "url": "https://in-mc-vod.fancode.com/mumbai/4249874_english_hls_7f5541685962438_1ta-di_h264/index.m3u8",
       "headers": {
         "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
         "Referer": "https://fancode.com/"
       },
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251197_53172_UGA_UAE_FC-App.png",
-      "tvg_id": "4251197",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
+      "tvg_id": "4249874",
       "sid": "5a1992ef-172b-4d9b-a61f-5de9231e108d",
       "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream in an external player (VLC/MPV).",
       "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251197_english_hls_fc408818a845847_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Uganda%20Vs%20United%20Arab%20Emirates&from=sports&mode=web"
-    },
-    {
-      "name": "ENG | Bhutan Vs Maldives",
-      "group": "Fancode (INDIA ONLY)",
-      "url": "https://in-mc-vod.fancode.com/mumbai/4251669_english_hls_acac62378670725_1ta-di_h264/index.m3u8",
-      "headers": {
-        "User-Agent": "ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1",
-        "Referer": "https://fancode.com/"
-      },
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251669_53193_BHU_MDV_fc-app.png",
-      "tvg_id": "4251669",
-      "sid": "5a1992ef-172b-4d9b-a61f-5de9231e108d",
-      "reminder": "If you are outside India or Bangladesh, turn on an India/Bangladesh VPN before starting the stream in an external player (VLC/MPV).",
-      "routing": "proxied",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251669_english_hls_acac62378670725_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Bhutan%20Vs%20Maldives&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4249874_english_hls_7f5541685962438_1ta-di_h264%2Findex.m3u8&name=ENG%20%7C%20Sydney%20Fc%20Vs%20Perth%20Glory&from=sports&mode=web"
     },
     {
       "name": "FS 1 - AQ",
@@ -1289,87 +999,9 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fotte.cache.aiv-cdn.net%2Fbom-nitro%2Flive%2Fclients%2Fdash%2Fenc%2Fmkhyo2kxny%2Fout%2Fv1%2Faefca6420f944a9482e117f315de535f%2Fcenc.mpd&name=FANCODE%20720p%20SD&from=sports&mode=web"
     },
     {
-      "name": "[LIVE] Sri Lanka Women Vs Australia Women - Australia Women tour of Sri Lanka, 2026",
+      "name": "[LIVE] England Vs South Africa",
       "group": "Fancode Worldwide",
-      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251663_english_hls_07d9a9cc5173554_1ta-di_h264%2Findex.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251663_english_hls_07d9a9cc5173554_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Sri%20Lanka%20Women%20Vs%20Australia%20Women%20-%20Australia%20Women%20tour%20of%20Sri%20Lanka%2C%202026&from=sports&mode=web"
-    },
-    {
-      "name": "[LIVE] New Zealand Vs Australia",
-      "group": "Fancode Worldwide",
-      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4250960_english_hls_f92c6d849d12608_2ta-di_h264%2Findex.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4250960_english_hls_f92c6d849d12608_2ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20New%20Zealand%20Vs%20Australia&from=sports&mode=web"
-    },
-    {
-      "name": "[LIVE] Thailand Vs Singapore",
-      "group": "Fancode Worldwide",
-      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251677_english_hls_ecad4743fe23096_1ta-di_h264%2Findex.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251677_english_hls_ecad4743fe23096_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Thailand%20Vs%20Singapore&from=sports&mode=web"
-    },
-    {
-      "name": "[LIVE] Nepal Vs Namibia",
-      "group": "Fancode Worldwide",
-      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251196_english_hls_1802b67a2f67910_1ta-di_h264%2Findex.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251196_53172_NEP_NAM_FC-App.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251196_english_hls_1802b67a2f67910_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Nepal%20Vs%20Namibia&from=sports&mode=web"
-    },
-    {
-      "name": "[LIVE] Uganda Vs United Arab Emirates",
-      "group": "Fancode Worldwide",
-      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251197_english_hls_fc408818a845847_1ta-di_h264%2Findex.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251197_53172_UGA_UAE_FC-App.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251197_english_hls_fc408818a845847_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Uganda%20Vs%20United%20Arab%20Emirates&from=sports&mode=web"
-    },
-    {
-      "name": "[LIVE] Bhutan Vs Maldives",
-      "group": "Fancode Worldwide",
-      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251669_english_hls_acac62378670725_1ta-di_h264%2Findex.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251669_53193_BHU_MDV_fc-app.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251669_english_hls_acac62378670725_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Bhutan%20Vs%20Maldives&from=sports&mode=web"
-    },
-    {
-      "name": "[PAUSED] England vs South Africa - England tour of South Africa, 2026-27",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251128_ENG/english.m3u8",
+      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251128_english_hls_8c2b8e42e692856_1ta-di_h264%2Findex.m3u8",
       "headers": {},
       "key": null,
       "logo": "https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png",
@@ -1377,20 +1009,72 @@
       "sid": "fancode-world-id",
       "reminder": null,
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251128_ENG%2Fenglish.m3u8&name=%5BPAUSED%5D%20England%20vs%20South%20Africa%20-%20England%20tour%20of%20South%20Africa%2C%202026-27&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251128_english_hls_8c2b8e42e692856_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20England%20Vs%20South%20Africa&from=sports&mode=web"
     },
     {
-      "name": "[UPCOMING] Melbourne Stars vs Adelaide Strikers - Big Bash League, 2026-27",
+      "name": "[LIVE] Adelaide Strikers Vs Melbourne Stars",
       "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251271_ENG/english.m3u8",
+      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251271_english_hls_f95015ac6d77358_7ta-di_h264%2Findex.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-web_1797403063195.jpg",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251271_53175_STA_STR_fc-app_1797403063156.jpg",
       "tvg_id": null,
       "sid": "fancode-world-id",
       "reminder": null,
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251271_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Melbourne%20Stars%20vs%20Adelaide%20Strikers%20-%20Big%20Bash%20League%2C%202026-27&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251271_english_hls_f95015ac6d77358_7ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Adelaide%20Strikers%20Vs%20Melbourne%20Stars&from=sports&mode=web"
+    },
+    {
+      "name": "[LIVE] Roorkee Striker Vs Bhagwanpur Heroes",
+      "group": "Fancode Worldwide",
+      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251651_english_hls_60a11e7e9866923_1ta-di_h264%2Findex.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-App.png",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251651_english_hls_60a11e7e9866923_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Roorkee%20Striker%20Vs%20Bhagwanpur%20Heroes&from=sports&mode=web"
+    },
+    {
+      "name": "[LIVE] Maldives Vs Bahrain",
+      "group": "Fancode Worldwide",
+      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251670_english_hls_53a9a0e04f59795_1ta-di_h264%2Findex.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251670_53193_MDV_BRN_fc-app.png",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4251670_english_hls_53a9a0e04f59795_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Maldives%20Vs%20Bahrain&from=sports&mode=web"
+    },
+    {
+      "name": "[LIVE] Sydney Fc Vs Perth Glory",
+      "group": "Fancode Worldwide",
+      "url": "https://mini.allinonereborn.site/fcw/player_world.html?url=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4249874_english_hls_7f5541685962438_1ta-di_h264%2Findex.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fmini.allinonereborn.site%2Ffcw%2Fplayer_world.html%3Furl%3Dhttps%253A%252F%252Fin-mc-vod.fancode.com%252Fmumbai%252F4249874_english_hls_7f5541685962438_1ta-di_h264%252Findex.m3u8&name=%5BLIVE%5D%20Sydney%20Fc%20Vs%20Perth%20Glory&from=sports&mode=web"
+    },
+    {
+      "name": "[PAUSED] New Zealand vs Australia - New Zealand tour of Australia, 2026-27",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4250960_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4250960_ENG%2Fenglish.m3u8&name=%5BPAUSED%5D%20New%20Zealand%20vs%20Australia%20-%20New%20Zealand%20tour%20of%20Australia%2C%202026-27&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] Tasmania Women vs Victoria Women - Women's National Cricket League, 2026-27",
@@ -1404,45 +1088,6 @@
       "reminder": null,
       "routing": "direct",
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249538_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Tasmania%20Women%20vs%20Victoria%20Women%20-%20Women%27s%20National%20Cricket%20League%2C%202026-27&from=sports&mode=web"
-    },
-    {
-      "name": "[UPCOMING] Philippines vs Thailand - Thailand T20I Invitational 2026",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251678_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251678_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Philippines%20vs%20Thailand%20-%20Thailand%20T20I%20Invitational%202026&from=sports&mode=web"
-    },
-    {
-      "name": "[UPCOMING] Roorkee Striker vs Bhagwanpur Heroes - Haridwar T20 League 2026",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251651_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251651_53191_ROS_BHW_FC-Web.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251651_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Roorkee%20Striker%20vs%20Bhagwanpur%20Heroes%20-%20Haridwar%20T20%20League%202026&from=sports&mode=web"
-    },
-    {
-      "name": "[UPCOMING] Maldives vs Bahrain - Gelephu Men's T20I Tri-Series 2026",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251670_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251670_53193_MDV_BRN_fc-web.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251670_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Maldives%20vs%20Bahrain%20-%20Gelephu%20Men%27s%20T20I%20Tri-Series%202026&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] Ganga Warriors vs Har Ki Pauri Knight - Haridwar T20 League 2026",
@@ -1476,12 +1121,25 @@
       "url": "https://allinonereborn2.online/fctest/playlists/match_4251081_ENG/english.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/IMG_7509.jpeg",
       "tvg_id": null,
       "sid": "fancode-world-id",
       "reminder": null,
       "routing": "direct",
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251081_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Gulf%20Giants%20vs%20Dubai%20Capitals%20-%20DP%20World%20ILT20%202026&from=sports&mode=web"
+    },
+    {
+      "name": "[UPCOMING] Sydney Thunder vs Sydney Sixers - Big Bash League, 2026-27",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4251272_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251272_53175_THU_SIX_fc-web_1797426126370.jpg",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251272_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Sydney%20Thunder%20vs%20Sydney%20Sixers%20-%20Big%20Bash%20League%2C%202026-27&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] West Bromwich Albion F.C. vs Sheffield United F.C. - EFL Championship 2026-27",
@@ -1523,19 +1181,6 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251671_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20TBC%20vs%20TBC%20-%20Gelephu%20Men%27s%20T20I%20Tri-Series%202026&from=sports&mode=web"
     },
     {
-      "name": "[UPCOMING] Sydney Thunder vs Sydney Sixers - Big Bash League, 2026-27",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251272_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251272_53175_THU_SIX_fc-web_1797426126370.jpg",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251272_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Sydney%20Thunder%20vs%20Sydney%20Sixers%20-%20Big%20Bash%20League%2C%202026-27&from=sports&mode=web"
-    },
-    {
       "name": "[UPCOMING] Royal Oman Stallions vs IAS Invincibles - Oman D20 2026",
       "group": "Fancode Worldwide",
       "url": "https://allinonereborn2.online/fctest/playlists/match_4251109_ENG/english.m3u8",
@@ -1547,19 +1192,6 @@
       "reminder": null,
       "routing": "direct",
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251109_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Royal%20Oman%20Stallions%20vs%20IAS%20Invincibles%20-%20Oman%20D20%202026&from=sports&mode=web"
-    },
-    {
-      "name": "[UPCOMING] Sydney FC vs Perth Glory - A-League 2026-27",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4249874_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249874_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Sydney%20FC%20vs%20Perth%20Glory%20-%20A-League%202026-27&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] Thailand vs Singapore - Thailand T20I Invitational 2026",
@@ -1614,19 +1246,6 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251110_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Mustafa%20Fragrance%20House%20Strikers%20vs%20Muscat%20Thunderers%20-%20Oman%20D20%202026&from=sports&mode=web"
     },
     {
-      "name": "[UPCOMING] Wellington Phoenix vs Auckland - A-League 2026-27",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4249875_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249875_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Wellington%20Phoenix%20vs%20Auckland%20-%20A-League%202026-27&from=sports&mode=web"
-    },
-    {
       "name": "[UPCOMING] Vedanta Royal vs Roorkee Striker - Haridwar T20 League 2026",
       "group": "Fancode Worldwide",
       "url": "https://allinonereborn2.online/fctest/playlists/match_4251654_ENG/english.m3u8",
@@ -1651,32 +1270,6 @@
       "reminder": null,
       "routing": "direct",
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251362_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Belgium%20vs%20Netherlands%20-%20FIH%20Pro%20League%20Men%27s%20Season%208%202026&from=sports&mode=web"
-    },
-    {
-      "name": "[UPCOMING] Brisbane Roar vs Western Sydney Wanderers - A-League 2026-27",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4249876_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249876_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Brisbane%20Roar%20vs%20Western%20Sydney%20Wanderers%20-%20A-League%202026-27&from=sports&mode=web"
-    },
-    {
-      "name": "[UPCOMING] Knockout Phase Draw - UEFA Women's Champions League Knockout Phase Draw",
-      "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4251349_ENG/english.m3u8",
-      "headers": {},
-      "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
-      "tvg_id": null,
-      "sid": "fancode-world-id",
-      "reminder": null,
-      "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251349_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Knockout%20Phase%20Draw%20-%20UEFA%20Women%27s%20Champions%20League%20Knockout%20Phase%20Draw&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] Birmingham City F.C. vs West Ham United - EFL Championship 2026-27",
@@ -1705,17 +1298,17 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4247728_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Sevilla%20FC%20vs%20Racing%20Club%20de%20Santander%20-%20LALIGA%202026-27&from=sports&mode=web"
     },
     {
-      "name": "[UPCOMING] Melbourne City vs Melbourne Victory - A-League 2026-27",
+      "name": "[UPCOMING] Wellington Phoenix vs Auckland - A-League 2026-27",
       "group": "Fancode Worldwide",
-      "url": "https://allinonereborn2.online/fctest/playlists/match_4249877_ENG/english.m3u8",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4249875_ENG/english.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249877_53101_MLC_MLV_fc-Web_1792223293467.jpg",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
       "tvg_id": null,
       "sid": "fancode-world-id",
       "reminder": null,
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249877_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Melbourne%20City%20vs%20Melbourne%20Victory%20-%20A-League%202026-27&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249875_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Wellington%20Phoenix%20vs%20Auckland%20-%20A-League%202026-27&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] Aston Villa Women vs London City Lionesses - Barclays Women's Super League 2026-27",
@@ -1770,30 +1363,108 @@
       "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4250030_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Southampton%20F.C.%20vs%20Blackburn%20Rovers%20F.C.%20-%20EFL%20Championship%202026-27&from=sports&mode=web"
     },
     {
-      "name": "[LIVE] 1st ODI - 18 Dec 2026 [ENG] - Sony Sports Ten 5 [ENG]",
-      "group": "SonyLiv Event Worldwide",
-      "url": "https://events-1fe.pages.dev/player.html?url=https%3A%2F%2Fmini.allinonereborn.site%2Fevents%2Fstream_proxy.php%3Furl%3Dhttps%253A%252F%252Fsonyeventsglobal.akamaized.net%252Fhls%252Flive%252F2037143%252FCriclive1712%252FENG%252Fstd_lrh-800300010.m3u8%253Fhdnea%253Dexp%253D1797610507~acl%253D%252F*~id%253D02273185680685909322639258768551~hmac%253D9643e74ea0c30d516ee68144847617746370ee3d6fddf698add10c73f2c963aa",
+      "name": "[UPCOMING] Brisbane Roar vs Western Sydney Wanderers - A-League 2026-27",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4249876_ENG/english.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797494888897945_NZ-W_vs_BAN-W_1st-ODI_live_landscape_thumb.jpg",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
       "tvg_id": null,
-      "sid": "sonyliv-world-id",
+      "sid": "fancode-world-id",
       "reminder": null,
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fevents-1fe.pages.dev%2Fplayer.html%3Furl%3Dhttps%253A%252F%252Fmini.allinonereborn.site%252Fevents%252Fstream_proxy.php%253Furl%253Dhttps%25253A%25252F%25252Fsonyeventsglobal.akamaized.net%25252Fhls%25252Flive%25252F2037143%25252FCriclive1712%25252FENG%25252Fstd_lrh-800300010.m3u8%25253Fhdnea%25253Dexp%25253D1797610507~acl%25253D%25252F%2A~id%25253D02273185680685909322639258768551~hmac%25253D9643e74ea0c30d516ee68144847617746370ee3d6fddf698add10c73f2c963aa&name=%5BLIVE%5D%201st%20ODI%20-%2018%20Dec%202026%20%5BENG%5D%20-%20Sony%20Sports%20Ten%205%20%5BENG%5D&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249876_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Brisbane%20Roar%20vs%20Western%20Sydney%20Wanderers%20-%20A-League%202026-27&from=sports&mode=web"
     },
     {
-      "name": "[UPCOMING] Upcoming - India vs Bangladesh - DP World Women's U19 Asia Cup 2026 - Sony Sports Ten 5 [HIN]",
-      "group": "SonyLiv Event Worldwide",
-      "url": "https://sonyliv.com",
+      "name": "[UPCOMING] Valencia CF vs RCD Espanyol - LALIGA 2026-27",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4247735_ENG/english.m3u8",
       "headers": {},
       "key": null,
-      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031185/1797433662474918_AC26_womensU19_india_vs_Bangladesh_today_landscape_thumb.jpg",
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247735_53004_VAL_ESL_FC-Web.png",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4247735_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Valencia%20CF%20vs%20RCD%20Espanyol%20-%20LALIGA%202026-27&from=sports&mode=web"
+    },
+    {
+      "name": "[UPCOMING] Melbourne City vs Melbourne Victory - A-League 2026-27",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4249877_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4249877_53101_MLC_MLV_fc-Web_1792223293467.jpg",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4249877_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Melbourne%20City%20vs%20Melbourne%20Victory%20-%20A-League%202026-27&from=sports&mode=web"
+    },
+    {
+      "name": "[UPCOMING] CA Osasuna vs Villarreal CF - LALIGA 2026-27",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4247737_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4247737_53004_OSN_VIL_FC-Web.png",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4247737_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20CA%20Osasuna%20vs%20Villarreal%20CF%20-%20LALIGA%202026-27&from=sports&mode=web"
+    },
+    {
+      "name": "[UPCOMING] Knockout Phase Draw - UEFA Women's Champions League Knockout Phase Draw",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4251349_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251349_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Knockout%20Phase%20Draw%20-%20UEFA%20Women%27s%20Champions%20League%20Knockout%20Phase%20Draw&from=sports&mode=web"
+    },
+    {
+      "name": "[UPCOMING] Spain vs Germany - FIH Pro League Men's Season 8 2026",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4251363_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251363_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Spain%20vs%20Germany%20-%20FIH%20Pro%20League%20Men%27s%20Season%208%202026&from=sports&mode=web"
+    },
+    {
+      "name": "[UPCOMING] Belgium Women vs Netherlands Women - FIH Pro League Women's Season 8 2026",
+      "group": "Fancode Worldwide",
+      "url": "https://allinonereborn2.online/fctest/playlists/match_4251432_ENG/english.m3u8",
+      "headers": {},
+      "key": null,
+      "logo": "https://www.fancode.com/skillup-uploads/cms-media/4251432_53183_BEL-W_NED-W_FC-WEB.jpg",
+      "tvg_id": null,
+      "sid": "fancode-world-id",
+      "reminder": null,
+      "routing": "direct",
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fallinonereborn2.online%2Ffctest%2Fplaylists%2Fmatch_4251432_ENG%2Fenglish.m3u8&name=%5BUPCOMING%5D%20Belgium%20Women%20vs%20Netherlands%20Women%20-%20FIH%20Pro%20League%20Women%27s%20Season%208%202026&from=sports&mode=web"
+    },
+    {
+      "name": "[LIVE] India vs Bangladesh - Semi-Final - 18 Dec 2026 [ENG] - Sony Sports Ten 5 [ENG]",
+      "group": "SonyLiv Event Worldwide",
+      "url": "https://events-1fe.pages.dev/player.html?url=https%3A%2F%2Fmini.allinonereborn.site%2Fevents%2Fstream_proxy.php%3Furl%3Dhttps%253A%252F%252Fsonyeventsglobal.akamaized.net%252Fhls%252Flive%252F2094590%252Fcriclive1812%252FENG%252Fstd_lrh-800300010.m3u8%253Fhdnea%253Dexp%253D1797633542~acl%253D%252F*~id%253D38747608578005197279867280064903~hmac%253D63d580352d167ba9ba3a6a569aaeb408b25d107c99cdf03f4108027e81590556",
+      "headers": {},
+      "key": null,
+      "logo": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031210/1797487576683200_AWCU19_18Dec_SF_India_vs_Bangladesh_live_landscape_thumb.jpg",
       "tvg_id": null,
       "sid": "sonyliv-world-id",
       "reminder": null,
       "routing": "direct",
-      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fsonyliv.com&name=%5BUPCOMING%5D%20Upcoming%20-%20India%20vs%20Bangladesh%20-%20DP%20World%20Women%27s%20U19%20Asia%20Cup%202026%20-%20Sony%20Sports%20Ten%205%20%5BHIN%5D&from=sports&mode=web"
+      "watch_page": "https://xo.livexoapp1.workers.dev/watch?url=https%3A%2F%2Fevents-1fe.pages.dev%2Fplayer.html%3Furl%3Dhttps%253A%252F%252Fmini.allinonereborn.site%252Fevents%252Fstream_proxy.php%253Furl%253Dhttps%25253A%25252F%25252Fsonyeventsglobal.akamaized.net%25252Fhls%25252Flive%25252F2094590%25252Fcriclive1812%25252FENG%25252Fstd_lrh-800300010.m3u8%25253Fhdnea%25253Dexp%25253D1797633542~acl%25253D%25252F%2A~id%25253D38747608578005197279867280064903~hmac%25253D63d580352d167ba9ba3a6a569aaeb408b25d107c99cdf03f4108027e81590556&name=%5BLIVE%5D%20India%20vs%20Bangladesh%20-%20Semi-Final%20-%2018%20Dec%202026%20%5BENG%5D%20-%20Sony%20Sports%20Ten%205%20%5BENG%5D&from=sports&mode=web"
     },
     {
       "name": "[UPCOMING] Upcoming - MG Indian Super League 2026-27 - Sony Sports Ten 2 [ENG]",
